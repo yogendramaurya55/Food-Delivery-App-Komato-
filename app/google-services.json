@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "159690610901",
+    "project_id": "komato-dc6b9",
+    "storage_bucket": "komato-dc6b9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:159690610901:android:4b1fdaa34fe641894aaa5c",
+        "android_client_info": {
+          "package_name": "com.example.komato"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDDItlrFlqxjYt3bJrs6mH-drkFd-Gz26g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
