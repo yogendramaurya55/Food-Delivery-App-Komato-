@@ -37,11 +37,18 @@ import androidx.compose.ui.res.colorResource
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.komato.R
 
 
+
+//@Preview
+//@Composable
+//private fun Preview(){
+//    DeliveryScreenSearchBar()
+//}
 @Composable
 fun DeliveryScreenSearchBar() {
 
@@ -88,7 +95,7 @@ fun DeliveryScreenSearchBar() {
             decorationBox = { innerTextField ->
                 if (query.isEmpty()) {
                     Text(
-                        text = "Restaurant name or adish...",
+                        text = "Restaurant name or a dish...",
                         fontSize = 16.sp,
                         color = Color.Gray
                     )
@@ -105,6 +112,8 @@ fun DeliveryScreenSearchBar() {
             tint = colorResource(R.color.purple_500),
             modifier = Modifier.size(24.dp)
         )
+
+        Spacer(Modifier.width(12.dp))
 
 
     }
