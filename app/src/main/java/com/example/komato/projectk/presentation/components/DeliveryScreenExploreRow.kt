@@ -35,7 +35,7 @@ fun ExploreRow(){
             .background(color = Color.White)
     ) {
         Text(
-            text = "Explore more",
+            text = "EXPLORE MORE",
             modifier = Modifier
                 .padding(
                     horizontal = 8.dp,

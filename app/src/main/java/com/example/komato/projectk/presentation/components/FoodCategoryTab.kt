@@ -24,15 +24,15 @@ import com.example.komato.R
 import com.example.komato.projectk.data.models.FoodCategoryData
 
 
-@Preview
-@Composable
-private fun Preview(){
-    FoodCategoryTabs(
-        modifier = Modifier,
-        selectedTabIndex = 0,
-        onTabSelected = {  }
-    )
-}
+//@Preview
+//@Composable
+//private fun Preview(){
+//    FoodCategoryTabs(
+//        modifier = Modifier,
+//        selectedTabIndex = 0,
+//        onTabSelected = {  }
+//    )
+//}
 @Composable
 fun FoodCategoryTabs(
     modifier: Modifier,

@@ -39,4 +39,7 @@ sealed class Routes{
     @Serializable
     object SearchBarScreen : Routes()
 
+    @Serializable
+    object FinalCheckOutScreen : Routes()
+
 }

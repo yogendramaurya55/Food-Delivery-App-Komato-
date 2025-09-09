@@ -12,6 +12,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.pager.HorizontalPager
 import androidx.compose.foundation.pager.PagerState
 import androidx.compose.foundation.pager.rememberPagerState
@@ -32,13 +33,26 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.colorResource
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.navigation.NavController
+import androidx.navigation.compose.rememberNavController
 import coil.compose.AsyncImage
 import com.example.komato.R
 
+
+@Preview
 @Composable
-fun HomeScreenCards(){
+private fun Preview(){
+    val navController = rememberNavController()
+    HomeScreenCards(navController)
+}
+
+@Composable
+fun HomeScreenCards(
+    navController: NavController
+){
     Card(
         onClick = {
             // navigation
@@ -51,16 +65,20 @@ fun HomeScreenCards(){
             .padding(horizontal = 16.dp)
     ) {
         Box(
-            modifier = Modifier.fillMaxSize()
+            modifier = Modifier.fillMaxSize(),
+
         ){
             val pager = rememberPagerState(initialPage = 0){4}
-            CardImagesRow(pagerState = pager)
+            CardImagesRow(
+                pagerState = pager,
+                modifier = Modifier
+            )
             Row (
                 modifier = Modifier
                     .fillMaxWidth()
                     .padding(top =10.dp , start = 12.dp , end = 12.dp)
                 ,
-                horizontalArrangement = Arrangement.Start
+                horizontalArrangement = Arrangement.SpaceBetween
             ){
                 when(pager.currentPage){
                     0 -> PriceCard(name = "Veg-Biryani" , price = "₹240")
@@ -75,7 +93,8 @@ fun HomeScreenCards(){
                         painterResource(R.drawable.baseline_bookmark_24),
                         modifier = Modifier.size(34.dp),
                         tint = Color.Black.copy(alpha = 0.6f),
-                        contentDescription = "BookMark"
+                        contentDescription = "BookMark",
+
                     )
                 }
             }
@@ -127,7 +146,7 @@ fun DetailCard() {
                 )
                 Card (
                     modifier = Modifier
-                        .size(45.dp)
+                        .width(45.dp)
                         .height(22.dp)
                     ,
                     shape = RoundedCornerShape(6.dp),
@@ -274,7 +293,8 @@ fun PriceCard(name: String, price: String) {
 }
 
 @Composable
-fun CardImagesRow(pagerState: PagerState) {
+fun CardImagesRow(pagerState: PagerState, modifier: Modifier) {
+    modifier.fillMaxSize()
     HorizontalPager(
         state = pagerState
     ) {
