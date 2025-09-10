@@ -232,7 +232,8 @@ fun App(
                 navigation<SubNavigation.MainHomeScreen>(startDestination = Routes.DeliveryScreen){
                     composable<Routes.DeliveryScreen> {
                         DeliveryScreen(
-                            navController = navController
+                            navController = navController,
+
                         )
                     }
 

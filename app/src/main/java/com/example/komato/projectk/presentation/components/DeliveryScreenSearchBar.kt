@@ -33,6 +33,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.colorResource
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
@@ -40,6 +41,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.navigation.NavController
 import com.example.komato.R
 
 
@@ -47,10 +49,12 @@ import com.example.komato.R
 //@Preview
 //@Composable
 //private fun Preview(){
-//    DeliveryScreenSearchBar()
+//
+//    val navController = NavController(LocalContext.current)
+//    DeliveryScreenSearchBar(navController)
 //}
 @Composable
-fun DeliveryScreenSearchBar() {
+fun DeliveryScreenSearchBar(navController: NavController) {
 
     var query by remember { mutableStateOf("") }
 
@@ -73,7 +77,7 @@ fun DeliveryScreenSearchBar() {
         Icon(
             Icons.Default.Search,
             contentDescription = "Search Icon",
-            tint = colorResource(R.color.purple_500),
+            tint = colorResource(R.color.red),
             modifier = Modifier.size(24.dp)
         )
 
@@ -109,7 +113,7 @@ fun DeliveryScreenSearchBar() {
         Icon(
             Icons.Default.Mic,
             contentDescription = "Voice Search ",
-            tint = colorResource(R.color.purple_500),
+            tint = colorResource(R.color.red),
             modifier = Modifier.size(24.dp)
         )
 

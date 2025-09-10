@@ -59,7 +59,7 @@ fun DiningSearchBar(){
         Icon(
             Icons.Default.Search,
             contentDescription = "Search Icon",
-            tint = colorResource(R.color.purple_500),
+            tint = colorResource(R.color.red),
             modifier = Modifier.size(24.dp)
         )
 
@@ -94,7 +94,7 @@ fun DiningSearchBar(){
         Icon(
             Icons.Default.Mic,
             contentDescription = "Voice Search ",
-            tint = colorResource(R.color.purple_500),
+            tint = colorResource(R.color.red),
             modifier = Modifier.size(24.dp)
         )
 
